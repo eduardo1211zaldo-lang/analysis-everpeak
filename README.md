@@ -13,7 +13,7 @@ El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores falt
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://github.com/eduardo1211zaldo-lang/analysis-everpeak/blob/main/everpeak_analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1vtEJaGmQF4FxjgFDcGRp2dSXj_SyfZCX#scrollTo=6366e6ed)
 
 O:
 
